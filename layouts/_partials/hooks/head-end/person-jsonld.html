@@ -22,14 +22,21 @@
       {{- $affiliation = $affiliation | append (dict "@type" "Organization" "name" .name "url" .url) -}}
     {{- end -}}
 
-    {{/* Several degrees share an institution, so de-duplicate before emitting. */}}
+    {{/* Several degrees share an institution, so de-duplicate before emitting.
+         The first entry for an institution supplies its url. */}}
     {{- $schools := slice -}}
+    {{- $schoolURLs := dict -}}
     {{- range .education -}}
       {{- $schools = $schools | append .institution -}}
+      {{- if and .url (not (index $schoolURLs .institution)) -}}
+        {{- $schoolURLs = merge $schoolURLs (dict .institution .url) -}}
+      {{- end -}}
     {{- end -}}
     {{- $alumniOf := slice -}}
     {{- range uniq $schools -}}
-      {{- $alumniOf = $alumniOf | append (dict "@type" "EducationalOrganization" "name" .) -}}
+      {{- $school := dict "@type" "EducationalOrganization" "name" . -}}
+      {{- with index $schoolURLs . -}}{{- $school = merge $school (dict "url" .) -}}{{- end -}}
+      {{- $alumniOf = $alumniOf | append $school -}}
     {{- end -}}
 
     {{- $person := dict

@@ -40,32 +40,39 @@ interests:
 education:
   - degree: PhD in Economics
     institution: University of Zurich
+    url: https://www.econ.uzh.ch/
     year: "2020 – present"
   - degree: Visiting Research Student
     institution: London School of Economics
+    url: https://www.lse.ac.uk/
     year: "2025"
   - degree: MSc Economics and Social Sciences
     institution: Bocconi University
+    url: https://www.unibocconi.it/en
     year: "2017 – 2019"
   - degree: BSc International Economics and Finance
     institution: Bocconi University
+    url: https://www.unibocconi.it/en
     year: "2014 – 2017"
 
 experience:
   - role: PhD intern
     org: Swiss National Bank
+    url: https://www.snb.ch/
     start: 2025-11-01
     summary: "Working with Pinar Yeşin and Laurence Wicht on trade invoicing and the external exposure of Swiss firms."
     logo: snb.png
 
   - role: Teaching Assistant
     org: University of Zurich
+    url: https://www.econ.uzh.ch/
     start: 2021-09-01
     summary: "TA for *Advanced Microeconomics*, *Empirical Methods for Economics*, and *Industrial Economics*."
     logo: uzh.png
 
   - role: Visiting student
     org: Bank of Italy
+    url: https://www.bancaditalia.it/
     start: 2022-01-01
     end: 2023-06-30
     summary: "Visited the Banca d'Italia under Andrea Lamorgese, Andrea Petrella, and Andrea Linarello. Built a quantitative spatial model of the Italian economy with international trade, applied to regional, sectoral, and trade-policy shocks."
@@ -73,6 +80,7 @@ experience:
 
   - role: Research Assistant
     org: Bocconi University
+    url: https://www.unibocconi.it/en
     start: 2019-07-01
     end: 2020-09-30
     summary: "Worked with Tom Schmitz on TFP measurement (profits, adjustment costs, capacity utilization), with Gianmarco Ottaviano on firm heterogeneity and trade as part of the ERC project MIMAT, and with Francesco Decarolis on survey design and web-scraping for IO and applied-micro projects."
@@ -80,6 +88,7 @@ experience:
 
   - role: Research Intern, Economic Consulting
     org: Europe Economics
+    url: https://www.europe-economics.com/
     start: 2018-07-01
     end: 2018-09-30
     summary: "Three-month internship in economic consulting in London."

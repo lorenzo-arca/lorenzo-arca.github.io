@@ -48,6 +48,7 @@
       {{ $summary := "" }}
       {{ $icon := "" }}
       {{ $logo := "" }}
+      {{ $url := "" }}
       {{ $tags := slice }}
       {{ $button_url := "" }}
       {{ $button_text := "" }}
@@ -64,6 +65,7 @@
       {{ with index . "summary" }}{{ $summary = strings.TrimSpace (printf "%v" .) }}{{ end }}
       {{ with index . "icon" }}{{ $icon = strings.TrimSpace (printf "%v" .) }}{{ end }}
       {{ with index . "logo" }}{{ $logo = strings.TrimSpace (printf "%v" .) }}{{ end }}
+      {{ with index . "url" }}{{ $url = strings.TrimSpace (printf "%v" .) }}{{ end }}
 
       {{ $tags_raw := index . "tags" }}
       {{ if reflect.IsSlice $tags_raw }}
@@ -93,7 +95,7 @@
       {{ end }}
 
       {{ if or $role $org }}
-        {{ $experience = $experience | append (dict "role" $role "org" $org "start" $start "end" $end "summary" $summary "icon" $icon "logo" $logo "tags" $tags "button" (dict "url" $button_url "text" $button_text "icon" $button_icon)) }}
+        {{ $experience = $experience | append (dict "role" $role "org" $org "start" $start "end" $end "summary" $summary "icon" $icon "logo" $logo "url" $url "tags" $tags "button" (dict "url" $button_url "text" $button_text "icon" $button_icon)) }}
       {{ end }}
     {{ end }}
   {{ end }}
@@ -214,9 +216,13 @@
               <h3 class="text-xl font-bold text-gray-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
                 {{ index $item "role" }}
               </h3>
-              {{/* Company */}}
+              {{/* Company — linked to the organisation's website when a url is given. */}}
               <p class="text-primary-600 dark:text-primary-400 font-medium mt-1">
-                {{ index $item "org" }}
+                {{ with index $item "url" }}
+                  <a href="{{ . | safeURL }}" target="_blank" rel="noopener" class="hover:underline underline-offset-2">{{ index $item "org" }}</a>
+                {{ else }}
+                  {{ index $item "org" }}
+                {{ end }}
               </p>
             </div>
             

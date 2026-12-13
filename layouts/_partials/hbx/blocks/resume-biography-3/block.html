@@ -444,6 +444,8 @@
             {{ with index . "end" }}{{ $end = printf "%v" . }}{{ end }}
             {{ $institution := "" }}
             {{ with index . "institution" }}{{ $institution = printf "%v" . }}{{ end }}
+            {{ $institution_url := "" }}
+            {{ with index . "url" }}{{ $institution_url = strings.TrimSpace (printf "%v" .) }}{{ end }}
             {{ $icon := "" }}
             {{ $iconRaw := index . "icon" }}
             {{ if eq (printf "%T" $iconRaw) "string" }}
@@ -467,7 +469,9 @@
                   {{/* Year and institution on the same line, space-separated. */}}
                   {{ if or $year $start $institution }}
                   <p class="text-gray-700 dark:text-gray-300 text-base mt-2">
-                    {{ with $institution }}{{ . }}{{ end }}
+                    {{ if and $institution $institution_url }}
+                      <a href="{{ $institution_url | safeURL }}" target="_blank" rel="noopener" class="hover:text-primary-600 dark:hover:text-primary-400 hover:underline underline-offset-2 transition-colors">{{ $institution }}</a>
+                    {{- else }}{{ with $institution }}{{ . }}{{ end }}{{ end }}
                     {{ if and $institution (or $year $start) }}<span class="text-gray-400 dark:text-gray-500"> · </span>{{ end }}
                     {{ if $year }}
                       <span class="text-gray-500 dark:text-gray-400">{{ $year }}</span>
