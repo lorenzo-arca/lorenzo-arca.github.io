@@ -50,6 +50,13 @@
           "url" site.BaseURL
     -}}
 
+    {{/* Searchers rarely type the accent, so also state the plain-ASCII
+         spelling of the name when it differs. */}}
+    {{- $plainName := .name.display -}}
+    {{- range slice (slice `[áàâä]` "a") (slice `[éèêë]` "e") (slice `[íìîï]` "i") (slice `[óòôö]` "o") (slice `[úùûü]` "u") -}}
+      {{- $plainName = replaceRE (index . 0) (index . 1) $plainName -}}
+    {{- end -}}
+    {{- if ne $plainName .name.display -}}{{- $person = merge $person (dict "alternateName" $plainName) -}}{{- end -}}
     {{- with $email -}}{{- $person = merge $person (dict "email" .) -}}{{- end -}}
     {{- with $affiliation -}}{{- $person = merge $person (dict "affiliation" .) -}}{{- end -}}
     {{- with $alumniOf -}}{{- $person = merge $person (dict "alumniOf" .) -}}{{- end -}}
