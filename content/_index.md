@@ -35,7 +35,7 @@ sections:
       text: |-
         My research lies at the intersection of **international trade**, **spatial economics**, **labor economics**, and **environmental economics**. I am particularly interested in how firms' sourcing and location decisions interact with imperfectly competitive labor markets, and in the regional implications of trade and environmental policy. My methods combine structural modeling with administrative micro-data (matched employer–employee, customs, balance sheets).
 
-        **Advisors:** [Ralph Ossa](https://www.econ.uzh.ch/en/people/faculty/ossa.html), [Josef Zweimüller](https://www.econ.uzh.ch/en/people/faculty/zweimueller.html), and [Armin Schmutzler](https://www.econ.uzh.ch/en/people/faculty/schmutzler.html) (University of Zurich).
+        **PhD advisors:** [Ralph Ossa](https://www.econ.uzh.ch/en/people/faculty/ossa.html), [Josef Zweimüller](https://www.econ.uzh.ch/en/people/faculty/zweimueller.html), and [Armin Schmutzler](https://www.econ.uzh.ch/en/people/faculty/schmutzler.html) (University of Zurich).
     design:
       columns: '1'
 
@@ -101,7 +101,7 @@ sections:
       title: Contact
       subtitle: ''
       text: |-
-        Email: [lorenzo.arca@econ.uzh.ch](mailto:lorenzo.arca@econ.uzh.ch)
+        Email: [lorenzo.arca@bancaditalia.it](mailto:lorenzo.arca@bancaditalia.it)
 
         Drafts of any work in progress available on request.
     design:

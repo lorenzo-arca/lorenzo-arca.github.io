@@ -5,26 +5,24 @@ name:
   display: Lorenzo Arcá
   given: Lorenzo
   family: Arcá
-role: PhD Candidate in Economics
+role: Economist
 
 bio: |
-  I am a 6th-year PhD candidate in Economics at the University of Zurich
-  and a PhD intern at the Swiss National Bank. My research combines
-  structural trade models, quantitative spatial analysis, and
-  reduced-form causal estimation to study how firms' offshoring,
-  sourcing, and location decisions interact with
-  imperfectly competitive labor markets — and the consequences for
-  workers, regions, and the environment.
+  I am an economist at the Bank of Italy, in the Emerging Markets and
+  World Trade Unit. I received my PhD in Economics from the University
+  of Zurich in 2026. My research combines structural trade models,
+  quantitative spatial analysis, and reduced-form causal estimation to
+  study how firms' offshoring, sourcing, and location decisions
+  interact with imperfectly competitive labor markets — and the
+  consequences for workers, regions, and the environment.
 
 affiliations:
-  - name: Swiss National Bank
-    url: https://www.snb.ch/
-  - name: University of Zurich
-    url: https://www.econ.uzh.ch/
+  - name: Bank of Italy
+    url: https://www.bancaditalia.it/
 
 links:
   - icon: at-symbol
-    url: mailto:lorenzo.arca@econ.uzh.ch
+    url: mailto:lorenzo.arca@bancaditalia.it
     label: E-mail
   - icon: brands/linkedin
     url: https://www.linkedin.com/in/lorenzo-arcà-9a912a115/
@@ -41,7 +39,7 @@ education:
   - degree: PhD in Economics
     institution: University of Zurich
     url: https://www.econ.uzh.ch/
-    year: "2020 – present"
+    year: "2020 – 2026"
   - degree: Visiting Research Student
     institution: London School of Economics
     url: https://www.lse.ac.uk/
@@ -56,17 +54,26 @@ education:
     year: "2014 – 2017"
 
 experience:
+  - role: Economist
+    org: Bank of Italy
+    url: https://www.bancaditalia.it/
+    start: 2026-12-01
+    summary: "Emerging Markets and World Trade Unit."
+    logo: bankitalia.png
+
   - role: PhD intern
     org: Swiss National Bank
     url: https://www.snb.ch/
     start: 2025-11-01
-    summary: "Working with Pinar Yeşin and Laurence Wicht on trade invoicing and the external exposure of Swiss firms."
+    end: 2026-11-30
+    summary: "Worked with Pinar Yeşin and Laurence Wicht on trade invoicing and the external exposure of Swiss firms."
     logo: snb.png
 
   - role: Teaching Assistant
     org: University of Zurich
     url: https://www.econ.uzh.ch/
     start: 2021-09-01
+    end: 2025-07-31
     summary: "TA for *Advanced Microeconomics*, *Empirical Methods for Economics*, and *Industrial Economics*."
     logo: uzh.png
 
